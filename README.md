@@ -11,7 +11,7 @@ and additional outcomes. I hope you enjoy my 5 years of effort and that it bring
 Currenlty we average 1,600 unique users monthly!
 
 <br><br>
-![alt text](https://github.com/mzak2/YATTG-Generator-Website/blob/main/images/home_screen.PNG)
+![alt text](https://github.com/mzak2/YATTG-Website/blob/main/images/home_screen.PNG)
 <br><br>
 
 
